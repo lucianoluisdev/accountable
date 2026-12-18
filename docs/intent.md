@@ -1,65 +1,65 @@
-# Intenção: o MVP do Accountable
+# Intent: the Accountable MVP
 
-## Problema
+## Problem
 
-Uma pequena empresa controla seus clientes e vendas em planilhas, caixas de entrada e na cabeça das pessoas. Ninguém consegue ver de relance com quais empresas negociamos, quem são nossos contatos, o que está no funil de vendas, o que aconteceu por último com um cliente ou o que precisa ser feito em seguida.
+A small business keeps track of its customers and sales in spreadsheets, inboxes and people's heads. Nobody can see at a glance which companies we deal with, who our contacts are, what's in the sales pipeline, what happened last with a customer or what needs doing next.
 
-## Resultado proposto
+## Proposed outcome
 
-O Accountable é um sistema de gestão empresarial: um CRM de vendas que vai crescer até virar um Business OS completo, incluindo ERP. Esta primeira versão, o MVP, é um CRM de vendas completo para uma pessoa, rodando no próprio computador dela. Pense nele como um Salesforce privado que faz muito bem o essencial do dia a dia de CRM. Ele deve parecer nítido, moderno e profissional, e ser um prazer de usar.
+Accountable is a business management system: a sales CRM that will grow into a full Business OS, including ERP. This first version, the MVP, is a complete sales CRM for one person, running on their own computer. Think of it as a private Salesforce that does the everyday CRM essentials really well. It should feel sharp, modern and professional, and be a pleasure to use.
 
-### Cinco seções
+### Five sections
 
-- **Dashboard**, a página inicial: como estão as vendas de relance. Negócios ganhos e receita ganha mês a mês, o pipeline aberto e sua receita esperada (o valor de cada negócio multiplicado pela probabilidade de fechamento), um funil de vendas mostrando quanto valor chega a cada etapa, atividades recentes e os follow-ups que estão próximos ou atrasados. Deve ser visualmente impressionante, com pelo menos um gráfico de linhas, um gráfico de barras e um visual do pipeline. Quais números cada um mostra, e como, fica a critério do designer.
-- **Organizations**: as empresas com as quais fazemos negócios. Abra uma para ver seus contatos e negócios.
-- **Contacts**: as pessoas com as quais lidamos, incluindo leads e clientes, com um filtro por status. Abra uma para ver sua organização e uma linha do tempo de tudo o que aconteceu com ela.
-- **Deals**: as vendas em potencial, com etapa, valor e data de fechamento de cada uma. Abra uma para ver seus detalhes e sua linha do tempo. Um negócio que ainda está aberto após a data prevista de fechamento se destaca, na tabela e no cartão do pipeline.
-- **Pipeline**: os negócios como cartões em um quadro, uma coluna por etapa. Arraste um cartão para outra coluna para mudar a etapa do negócio, ou dentro de uma coluna para mudar sua posição; um cartão pode ser solto em qualquer lugar de uma coluna e permanece onde foi solto. Um novo negócio pode ser adicionado direto em uma coluna, nessa etapa. O quadro mostra o valor total e a receita esperada dos negócios ainda abertos, cada coluna mostra os seus, e os números mudam assim que um cartão se move.
+- **Dashboard**, the landing page: how sales are going at a glance. Deals won and revenue won month by month, the open pipeline and its expected revenue (each deal's value times its probability of close), a sales funnel showing how much value reaches each stage, recent activity, and the follow-ups that are coming up or overdue. It should be visually stunning, with at least a line chart, a bar chart and a visual of the pipeline. Which figures each one shows, and how, is the designer's call.
+- **Organizations**: the companies we do business with. Open one to see its contacts and deals.
+- **Contacts**: the people we deal with, including leads and customers, with a filter by status. Open one to see their organization and a timeline of everything that has happened with them.
+- **Deals**: the potential sales, with each one's stage, value and close date. Open one to see its details and its timeline. A deal still open after its expected close date stands out, in the table and on its pipeline card.
+- **Pipeline**: the deals as cards on a board, one column per stage. Drag a card to another column to change the deal's stage, or within a column to change its place; a card can be dropped anywhere in a column, and it stays where it was dropped. A new deal can be added straight into a column, at that stage. The board shows the total value and expected revenue of the deals still open, each column shows its own, and the figures change as soon as a card moves.
 
-Toda tabela tem uma caixa de busca, colunas que podem ser ordenadas clicando nos cabeçalhos, uma forma de adicionar um novo registro, e editar e excluir em cada linha. É assim que adicionamos um novo negócio, um novo lead ou um novo cliente. Excluir pergunta antes e diz o que vai acontecer com os registros vinculados ao que está sendo excluído.
+Every table has a search box, columns you can sort by clicking their headings, a way to add a new record, and edit and delete on each row. That's how we add a new deal, a new lead or a new customer. Deleting asks first, and says what will happen to the records linked to the one being deleted.
 
-A partir de qualquer contato ou negócio você pode registrar uma atividade (uma nota, ligação ou e-mail) e dar a ela uma data de follow-up. Um follow-up aparece no dashboard como uma tarefa até ser marcado como concluído. Atividades também podem ser editadas e excluídas. Quando um negócio muda para outra etapa, incluindo Ganho ou Perdido, uma entrada como "Moved from Proposal to Negotiation" aparece automaticamente na linha do tempo dele e nas atividades recentes do dashboard.
+From any contact or deal you can log an activity (a note, call or email) and give it a follow-up date. A follow-up shows on the dashboard as a task until it's marked done. Activities can be edited and deleted too. When a deal moves to another stage, including Won or Lost, an entry such as "Moved from Proposal to Negotiation" appears in its timeline and in the dashboard's recent activity by itself.
 
-### Quatro tipos de registro
+### Four kinds of record
 
-- **Organization**: uma empresa com a qual fazemos negócios. Nome, site, setor e anotações. Uma organização tem vários contatos e vários negócios.
-- **Contact**: uma pessoa com a qual lidamos. Nome, e-mail, telefone, cargo, a organização à qual pertence e um status (lead, qualified ou customer). Um lead é um contato com status lead, então não há uma lista separada de leads.
-- **Deal**: uma venda em potencial. Nome, a organização e o contato principal com quem está, sua etapa (New, Qualified, Proposal, Negotiation, Won ou Lost), seu valor em dólares americanos, sua probabilidade de fechamento e sua data prevista ou real de fechamento. Cada etapa tem uma probabilidade usual de fechamento, e um negócio assume a probabilidade da nova etapa quando muda; uma probabilidade definida manualmente é mantida até a etapa mudar.
-- **Activity**: algo que aconteceu, ou precisa acontecer, com um contato ou negócio. Tipo (note, call ou email), o contato ou negócio ao qual se relaciona, uma descrição e quando aconteceu, e opcionalmente uma data de follow-up e se está concluída.
+- **Organization**: a company we do business with. Name, website, industry and notes. An organization has many contacts and many deals.
+- **Contact**: a person we deal with. Name, email, phone, job title, the organization they belong to, and a status (lead, qualified or customer). A lead is a contact with the lead status, so there's no separate list of leads.
+- **Deal**: a potential sale. Name, the organization and the main contact it is with, its stage (New, Qualified, Proposal, Negotiation, Won or Lost), its value in US dollars, its probability of close, and its expected or actual close date. Each stage has a usual probability of close, and a deal takes its new stage's probability when it moves; a probability set by hand is kept until the stage changes.
+- **Activity**: something that happened, or needs to happen, with a contact or deal. Type (note, call or email), the contact or deal it relates to, a description and when it happened, and optionally a follow-up date and whether it's done.
 
-### Dados de exemplo
+### Sample data
 
-O Accountable vem com dados de exemplo realistas, para que cada tela pareça viva na primeira vez que inicia: organizações em vários setores, contatos em todos os status, negócios em todas as etapas (incluindo negócios ganhos e perdidos nos últimos meses, negócios previstos para fechar nos próximos meses e alguns atrasados), e atividades com alguns follow-ups vencendo em breve e outros atrasados.
+Accountable comes with realistic sample data, so every screen looks alive the first time it starts: organizations across several industries, contacts at every status, deals at every stage (including deals won and lost over the past months, deals expected to close in the months ahead and a few running late), and activities with some follow-ups due soon and some overdue.
 
-### Aparência
+### Look and feel
 
-O visual segue as diretrizes de marca do Accountable, que têm prioridade sobre qualquer orientação geral de design. O MVP é em modo claro, projetado para tela de notebook ou desktop.
+The look follows Accountable's brand guidelines, which take priority over any general design guidance. The MVP is light mode, designed for a laptop or desktop screen.
 
-## Usuários e sistemas afetados
+## Affected users and systems
 
-- Um vendedor, usando o Accountable no próprio computador todos os dias. O restante da equipe de vendas entra depois.
-- Nenhum outro sistema está envolvido ainda.
+- One salesperson, using Accountable on their own computer every day. The rest of the sales team joins later.
+- No other systems are involved yet.
 
-## Restrições
+## Constraints
 
-- A tecnologia em `docs/TECH_STACK.md`.
-- Roda localmente com um comando documentado que funciona em Mac, Linux e Windows, e não precisa de conexão com a internet para usar.
-- Toda alteração é mantida: continua lá após atualizar o navegador, e toda vez que o app inicia mostra todas as alterações feitas antes.
-- Um comando documentado redefine os dados para os dados de exemplo, para começar tudo de novo do zero.
-- Não está no MVP: login, contas de usuário ou vários usuários; modo escuro ou layout para celulares; recursos de IA; integrações de e-mail, calendário ou telefone; moedas diferentes de dólares americanos; relatórios além do dashboard; tags ou campos personalizados; alterar as etapas do pipeline; importar ou exportar dados.
+- The technology in `docs/TECH_STACK.md`.
+- It runs locally with one documented command that works on Mac, Linux and Windows, and needs no internet connection to use.
+- Every change is kept: it's still there after a browser refresh, and every time the app starts it shows every change made before.
+- One documented command resets the data to the sample data, to start again from scratch.
+- Not in the MVP: sign-in, user accounts or several users; a dark mode or a layout for phones; AI features; email, calendar or phone integrations; currencies other than US dollars; reports beyond the dashboard; tags or custom fields; changing the pipeline stages; importing or exporting data.
 
-## Critérios de sucesso
+## Success criteria
 
-1. Alguém sem conhecimento técnico consegue iniciar o Accountable com o comando documentado, abrir no navegador e cair no dashboard, com dados de exemplo em todas as telas.
-2. Organizations, contacts (leads, qualified contacts e customers) e deals podem cada um ser adicionados, encontrados por busca, ordenados, editados e excluídos a partir de suas tabelas, e toda alteração continua lá após um refresh e após reiniciar. Excluir pergunta antes. O comando de reset traz de volta os dados de exemplo.
-3. Contacts podem ser filtrados por status, e a página de cada registro mostra os registros vinculados a ele.
-4. Arrastar um negócio para outra coluna no pipeline muda sua etapa e sua probabilidade de fechamento, e a lista de deals mostra ambos. Um cartão solto em qualquer lugar de uma coluna, inclusive mais para cima ou mais para baixo na própria coluna, fica lá após um refresh. Os totais e a receita esperada do quadro e das colunas mudam assim que o cartão se move. Um negócio adicionado em uma coluna começa nessa etapa, e negócios atrasados se destacam.
-5. Uma atividade ou follow-up registrada em um contato ou negócio aparece na linha do tempo dele, do mais recente para o mais antigo, assim como uma entrada para cada mudança de etapa. Follow-ups aparecem no dashboard como próximos ou atrasados até serem marcados como concluídos.
-6. Os números do dashboard batem com os dados e refletem um negócio marcado como ganho ou um novo follow-up.
-7. Cada tela é nítida, moderna e profissional e segue a marca. O dashboard é visualmente impressionante, com um gráfico de linhas, um gráfico de barras e um visual do pipeline.
-8. Antes de ser considerado concluído, alguém o usou de ponta a ponta em um navegador real, como um vendedor faria: cada seção e cada ação acima, cada tela conferida visualmente, sem erros no console do navegador. Passar nos testes é necessário, mas não é suficiente.
+1. Someone non-technical can start Accountable with the one documented command, open it in a browser and land on the dashboard, with sample data on every screen.
+2. Organizations, contacts (leads, qualified contacts and customers) and deals can each be added, found by searching, sorted, edited and deleted from their tables, and every change is still there after a refresh and after a restart. Deleting asks first. The reset command brings back the sample data.
+3. Contacts can be filtered by status, and each record's page shows the records it's linked to.
+4. Dragging a deal to another column on the pipeline changes its stage and its probability of close, and the deals list shows both. A card dropped anywhere in a column, including higher or lower in its own column, stays there after a refresh. The board's and the columns' totals and expected revenue change as soon as the card moves. A deal added in a column starts at that stage, and late deals stand out.
+5. An activity or follow-up logged on a contact or deal appears in its timeline, newest first, and so does an entry for each change of stage. Follow-ups show on the dashboard as upcoming or overdue until they're marked done.
+6. The dashboard's figures match the data, and they reflect a deal marked won or a new follow-up.
+7. Every screen is sharp, modern and professional, and follows the brand. The dashboard is visually stunning, with a line chart, a bar chart and a visual of the pipeline.
+8. Before it's called done, someone has used it end to end in a real browser, the way a salesperson would: every section and every action above, each screen checked by eye, with no errors in the browser's console. Passing tests is necessary, but it isn't enough.
 
-## Questões em aberto
+## Open questions
 
-- Login, várias pessoas compartilhando os mesmos dados e um registro de quem fez o quê ficam para uma intenção futura.
-- Disponibilizar o Accountable para pessoas além do computador em que ele roda também fica para depois.
+- Sign-in, several people sharing the same data, and a record of who did what are for a later intent.
+- Making Accountable available to people beyond the computer it runs on is for later too.
